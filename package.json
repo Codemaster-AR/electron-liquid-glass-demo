@@ -1,0 +1,10 @@
+{
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^42.3.0",
+    "electron-liquid-glass": "^1.1.1"
+  }
+}
